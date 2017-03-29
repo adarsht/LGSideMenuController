@@ -31,3 +31,5 @@ Carthage/Build
 
 # Other
 ._*
+config.bat
+node_modules
